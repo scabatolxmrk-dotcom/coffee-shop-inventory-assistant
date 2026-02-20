@@ -1,0 +1,5 @@
+{
+  "name": "Coffee Shop Inventory Assistant",
+  "description": "An AI-powered assistant to track coffee shop inventory, predict stock levels, and assist with ordering.",
+  "requestFramePermissions": []
+}
